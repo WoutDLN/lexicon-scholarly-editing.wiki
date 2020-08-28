@@ -1,1 +1,1 @@
-add contributor
+## Add yourself as a contributor
