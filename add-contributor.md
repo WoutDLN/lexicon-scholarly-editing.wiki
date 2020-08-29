@@ -29,5 +29,7 @@ Copy this information into your new `.md` file, and adjust the variables to your
 
 When that's done, you can write a short bio under the front matter block. Just a couple of lines about yourself, usually your affiliation and job title, field of interest, that type of stuff. You can use regular markdown commands here to put in links, render text in italics, etc. 
 
+### Done!
+
 Save the file, stage, commit and (eventually) push your file, and that's it -- you're done! You've successfully added a profile page to the Lexicon, allowing us to reference your work on the website. You can now move on to Step 2: add your resource to the bibliography.
 
