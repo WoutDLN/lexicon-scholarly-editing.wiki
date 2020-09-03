@@ -26,7 +26,7 @@ This variable takes the language in which the definition is written as its value
 This variable takes the `username` of the contributor who originally provided the definition as its value. In this case, that is `wout`. 
 
 #### last_updated_by
-This variable takes the `username` of the contributor who has made the last change to the definition as its value. When you're putting the definition in there yourself, both `contributor` and `last_updated_by` will refer to your username. If you are making a change (e.g. fixing a typo) to someone else's definition, the original poster's `username remains in the `contributor` field, but you can replace the `last_updated_by` value to your own `username`. In the case of the present example, the `last_updated_by` variable also has `wout` as its value. 
+This variable takes the `username` of the contributor who has made the last change to the definition as its value. When you're putting the definition in there yourself, both `contributor` and `last_updated_by` will refer to your username. If you are making a change (e.g. fixing a typo) to someone else's definition, the original poster's `username` remains in the `contributor` field, but you can replace the `last_updated_by` value to your own `username`. In the case of the present example, the `last_updated_by` variable also has `wout` as its value. 
 
 For a complete example of the front matter and definition for `avantTexte_2004_Deppman.md`, see below.
 
