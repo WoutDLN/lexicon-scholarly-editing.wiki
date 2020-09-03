@@ -39,3 +39,8 @@ As the example above already illustrates, lemmas can have categories and tags to
 
 ---
 ```
+
+### Done!
+
+Save the file, stage, commit and (eventually) push your file, and that's it -- you're done! You've successfully added a profile page to the Lexicon, allowing us to reference your work on the website. You can now move on to the final step: add the definition itself to the Lexicon.
+
