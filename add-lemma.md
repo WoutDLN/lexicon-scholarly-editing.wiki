@@ -27,7 +27,6 @@ If the lemma you're trying to add to the lexicon includes diacritical signs in i
  tags: [processus-programme]
 
 ---
-
 ```
 
 #### categories and tags
@@ -39,5 +38,4 @@ As the example above already illustrates, lemmas can have categories and tags to
  categories: [Editions, Digital Scholarly Editing]
 
 ---
-
 ```
