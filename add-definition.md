@@ -31,7 +31,7 @@ This variable takes the `username` of the contributor who has made the last chan
 For a complete example of the front matter and definition for `avantTexte_2004_Deppman.md`, see below.
 
 ### Write the definition
-Below the file's front matter is where the actual definition will go. Write these using markdown conventions, trying to mimic the original typography as closely as possible (using `_italics_`, `**bold**`, etc.). As with regular markdown, you can also use HTML tags with CSS in the `@style` attribute for more complex styling (e.g. `<span style="letter-spacing:2px>` for words that are spaced differently, or `<span style="font-variant:smallcaps">` for small caps. 
+Below the file's front matter is where the actual definition will go. Write these using markdown conventions, trying to mimic the original typography as closely as possible (using `_italics_`, `**bold**`, etc.). As with regular markdown, you can also use HTML tags with CSS in the `@style` attribute for more complex styling (e.g. `<span style="letter-spacing:2px>` for words that are spaced differently, or `<span style="font-variant:smallcaps">` for small caps). 
 
 ### Add links to other definitions
 If you know that your definition mentions concepts that are already present in the Lexicon, it would be a great help if you can also add links to those concepts in the definition you're uploading. You can do that by using the standard markdown format of `[linked text](URL)`. The `[linked text]` contains the word(s) that will receive a hyperlink, and the `(URL)` contains a relative link to the definition you're linking to. In the Lexicon, that comes down to `lemmaFileName.html`. 
