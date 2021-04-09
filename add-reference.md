@@ -37,7 +37,7 @@ where:
 - **only letters and underscores** `[a-z, _]`
 - **`author`** = last name of first author
 - **`title`** = first word of title EXCEPT articles in any language (e.g. _a, an, the_ for English)
-- **year** if a book was published in multiple volumes, `_volumenumber` is appended to the `year`
+- **`year`** = year of publication, but if a book was published in multiple volumes, `_volumenumber` is appended to the `year`
 
 ##### Examples:
 
