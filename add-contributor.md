@@ -6,7 +6,7 @@ Of course, this is something you only have to do once. If you already have a pro
 
 ### Make your personal `.md` file
 
-Once you've forked the Lexicon's GitHub repo, and cloned it onto your own device, you'll find the profile files in the `_contributors` directory. Create a new markdown file there (or -- easier still -- duplicate someone else's, and modify the file from there). Name the file after your username: `yourUsername.md`. 
+Once you've forked the Lexicon's GitHub repo, and cloned it onto your own device, you'll find the profile files in the `_contributors` directory. Create a new markdown file there (or -- easier still -- duplicate [contribot's](https://raw.githubusercontent.com/WoutDLN/lexicon-scholarly-editing/main/_contributors/contribot.md), and modify the file from there). Name the file after your username, but be sure to use a [slugified](https://slugify.online) version (no symbols, diacritics, spaces, or capitalised letters): `your-username.md`.   
 
 ### Add the front matter
 
@@ -16,9 +16,9 @@ In my case, this Front Matter block looks like this:
 
 ```
 ---
-username: wout
+username: Wout
 name: Wout Dillen
-position: Editor in Chief
+position: Editor
 joined: 2012-01-01
 ---
 ``` 
