@@ -8,6 +8,6 @@ At this point though, the tutorial does require that you already know how GitHub
 
 Again, it’s my ambition to also describe a workflow for doing all those things from scratch. That way new researchers In the field have an easy way to learn how to use GitHub and Atom. But that is for later, hopefully the near future.
 
-**For a trimmed down quick reference version of these four steps, please check out our [CONTRIBUTING.md](https://github.com/WoutDLN/lexicon-scholarly-editing/blob/master/CONTRIBUTING.md) file**. 
+**tl;dr: For a trimmed down quick reference version of these four steps, please check out our [CONTRIBUTING.md](https://github.com/WoutDLN/lexicon-scholarly-editing/blob/master/CONTRIBUTING.md) file**. 
 
 Enjoy!
