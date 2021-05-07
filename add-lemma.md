@@ -4,16 +4,21 @@ Once you've [added your source to the Lexicon's bibliography file](https://githu
 
 ### Create a new lemma file 
 
-Once you've forked the Lexicon's GitHub repo, and cloned it onto your own device, you'll find the Lexicon's lemmas in the `_lexicon` directory. Create a new markdown file for your lemma. For the filename of your new markdown file, just use the lemma itself, in lower case. If the lemma is a compound, capitalise the first letter of the second word (and any subsequent word) in the compound. A good example here is the lemma `handwrittenTextRecognition.md`. If the word is an abbreviation (such as TEI, DTD, HTML, etc.), you can just use all caps in the file name (e.g. `TEI.md`). 
+Once you've forked the Lexicon's GitHub repo, and cloned it onto your own device, you'll find the Lexicon's lemmas in the `_lexicon` directory. Create a new markdown file for your lemma. For the filename of your new markdown file, just use the lemma itself, in lower case. If the lemma is a compound, capitalise the first letter of the second word (and any subsequent word) in the compound. A good example here is the lemma `digitalLibraryProject.md`. If the word is an abbreviation (such as TEI, DTD, HTML, etc.), you can just use all caps in the file name (e.g. `TEI.md`). 
 
 ### Write the lemma's front matter
 
 Like the [contributor](https://github.com/WoutDLN/lexicon-scholarly-editing/wiki/add-contributor/) and [definition](https://github.com/WoutDLN/lexicon-scholarly-editing/wiki/add-definition/) files, lemma files need YAML front matter. In fact, that's all the lemma file will consist of. YAML front matter is written in between two triple dash `---` lines, and consists of valuables with their values. 
 
 #### name
-The only necessary variable here is `name`, which provides the lemma's name, written in full. This is the name that will be called in each of its definition's front matter, and also determines how the lemma will be listed in the Lexicon. Again, please use lower case here. You can split up compounds to their individual words, and lower case each of those words too. An example here would be:
+The only necessary variable here is `name`, which provides the lemma's name, written in full. This is the name that will be called in each of its definition's front matter, and also determines how the lemma will be listed in the Lexicon. Again, please use lower case here, and make sure you don't use colons (`:`) or commas (`,`). You can split up compounds to their individual words, and lower case each of those words too. For `digitalLibraryProject` that would be:
 ```
-name: handwritten text recognition
+name: digital library project
+```
+
+If the word is an abbreviation, it's good practice to put the expanded version in `(`parentheses`)`. Like with `HTR.md`:
+```
+name: HTR (Handwritten Text Recognition)
 ```
 
 #### name_diacritics
