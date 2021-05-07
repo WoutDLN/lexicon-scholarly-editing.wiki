@@ -23,13 +23,13 @@ joined: 2012-01-01
 ---
 ``` 
 
-Copy this information into your new `.md` file, and adjust the variables to your personal situation. Choose a `username` (the most uniform choice here would be your first name, not capitalised), write out your full `name`, fill out your `position` as a `contributor`, and fill out today's date as the date you joined the Lexicon. This date is written in the `YYYY-MM-DD` format. 
+Copy this information into your new `.md` file, and adjust the variables to your personal situation. Choose a `username` (the most uniform choice here would be your first name), write out your full `name`, fill out your `position` as a `contributor`, and fill out today's date as the date you joined the Lexicon. This date is written in the `YYYY-MM-DD` format. 
 
 ### Write a short bio
 
-When that's done, you can write a short bio under the front matter block. Just a couple of lines about yourself, usually your affiliation and job title, field of interest, that type of stuff. You can use regular markdown commands here to put in links, render text in italics, etc. 
+When that's done, you can write a short bio under the front matter block. Just a couple of lines about yourself, usually your affiliation and job title, field of interest, that type of stuff. You can use regular [markdown](https://www.markdownguide.org) commands here to put in links, render text in italics, etc. 
 
 ### Done!
 
-Save the file, stage, commit and (eventually) push your file, and that's it -- you're done! You've successfully added a profile page to the Lexicon, allowing us to reference your work on the website. You can now move on to Step 2: add your resource to the bibliography.
+Save the file, stage, commit and (eventually) push your file, and that's it -- you're done! You've successfully added a profile page to the Lexicon, allowing us to reference your work on the website. You can now move on to [Step 2](https://github.com/WoutDLN/lexicon-scholarly-editing/wiki/add-reference): add your resource to the bibliography.
 
